@@ -12,6 +12,11 @@ updates:
       day: monday
       time: "06:00"
       timezone: Asia/Yerevan
+    # sit out the first week of a release: hijacked packages are usually
+    # caught within days. Version updates only, security PRs never wait
+    # (GitHub's own default is 3 days).
+    cooldown:
+      default-days: 7
     groups:
       go-security:
         applies-to: security-updates
@@ -28,6 +33,8 @@ updates:
       day: monday
       time: "06:00"
       timezone: Asia/Yerevan
+    cooldown:
+      default-days: 7
     groups:
       actions:
         patterns: ["*"]
