@@ -190,7 +190,7 @@ func (m rootModel) View() string {
 		str.WriteByte('\n')
 		str.WriteString(white.Render(safeStepIcon))
 		str.WriteString(" Սա safe step էր։\n")
-		str.WriteString("Դեռ չես անցել, բայց Amulet-ի կամ Perfect Run-ի progress-ը չես կորցրել։\n\n")
+		str.WriteString("Դեռ չես անցել, բայց Ամուլետի կամ Անթերի Սերիայի progress-ը չես կորցրել։\n\n")
 	} else if m.result == api.VerificationResultSlugFailure {
 		str.WriteByte('\n')
 		str.WriteByte('\n')
