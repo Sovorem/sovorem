@@ -23,7 +23,7 @@ var (
 var rootCmd = &cobra.Command{
 	Use:   "sovorem",
 	Short: "Sovorem.am-ի պաշտոնական CLI",
-	Long: `Sovorem.am-ի պաշտոնական CLI-ը։ Այս ծրագիրը նախատեսված Է
+	Long: `Sovorem.am-ի պաշտոնական CLI-ը։ Այս ծրագիրը նախատեսված է
 որպես կայքի օգնական app (ոչ թե փոխարինող)։`,
 }
 
@@ -135,7 +135,7 @@ func requireUpdated(cmd *cobra.Command, args []string) {
 	if info == nil {
 		if !promptToContinue(
 			"ԶԳՈՒՇԱՑՈՒՄ. Հնարավոր չի ստանալ version-ի տվյալները",
-			"Հնարավոր չեղավ ստուգել՝ արդյոք քո sovorem CLI-ը update արած Է։",
+			"Հնարավոր չեղավ ստուգել՝ արդյոք քո sovorem CLI-ը update արած է։",
 			"Շարունակե՞նք ամեն դեպքում",
 		) {
 			os.Exit(1)
@@ -145,7 +145,7 @@ func requireUpdated(cmd *cobra.Command, args []string) {
 	if info.FailedToFetch != nil {
 		if !promptToContinue(
 			"ԶԳՈՒՇԱՑՈՒՄ. Հնարավոր չի ստանալ version-ի տվյալները",
-			fmt.Sprintf("Հնարավոր չեղավ ստուգել՝ արդյոք քո sovorem CLI-ը update արած Է. %s", info.FailedToFetch.Error()),
+			fmt.Sprintf("Հնարավոր չեղավ ստուգել՝ արդյոք քո sovorem CLI-ը update արած է. %s", info.FailedToFetch.Error()),
 			"Շարունակե՞նք ամեն դեպքում",
 		) {
 			os.Exit(1)
@@ -181,7 +181,7 @@ func promptToContinue(title string, message string, prompt string) bool {
 func requireAuth(cmd *cobra.Command, args []string) {
 	promptLoginAndExitIf := func(condition bool) {
 		if condition {
-			fmt.Fprintln(os.Stderr, "Այս command-ը run անելու համար պետք Է login եղած լինես։")
+			fmt.Fprintln(os.Stderr, "Այս command-ը run անելու համար պետք է login եղած լինես։")
 			fmt.Fprintln(os.Stderr, "Արի սկզբից 'sovorem login' run անենք։")
 			os.Exit(1)
 		}

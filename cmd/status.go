@@ -56,10 +56,10 @@ func checkVersionStatus(cmd *cobra.Command) {
 	}
 
 	if info.IsOutdated {
-		fmt.Printf("CLI-ը հնացել Է. %s → հասանելի Է %s\n", info.CurrentVersion, info.LatestVersion)
+		fmt.Printf("CLI-ը հնացել է. %s → հասանելի է %s\n", info.CurrentVersion, info.LatestVersion)
 		fmt.Println("Run արա 'sovorem upgrade'՝ update անելու համար")
 	} else {
-		fmt.Printf("CLI-ը update արած Է (%s)\n", info.CurrentVersion)
+		fmt.Printf("CLI-ը update արած է (%s)\n", info.CurrentVersion)
 	}
 }
 
