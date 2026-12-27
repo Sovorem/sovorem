@@ -12,7 +12,7 @@ import (
 var statusCmd = &cobra.Command{
 	Use:   "status",
 	Short: "Տեսնել login-ի և CLI-ի version-ի status-ը",
-	Long:  "Ցույց տալ՝ արդյոք login ես եղել և արդյոք CLI-ը update արած Է",
+	Long:  "Ցույց տալ՝ արդյոք login ես եղել և արդյոք CLI-ը update արած է",
 	Run: func(cmd *cobra.Command, args []string) {
 		checkAuthStatus()
 		fmt.Println() // Blank line for readability
@@ -31,7 +31,7 @@ func checkAuthStatus() {
 	// Verify token is still valid by attempting to refresh
 	_, err := api.FetchAccessToken()
 	if err != nil {
-		fmt.Println("Authentication-ի ժամկետն անցել Է")
+		fmt.Println("Authentication-ի ժամկետն անցել է")
 		fmt.Println("Run արա 'sovorem login'՝ նորից login լինելու համար")
 		return
 	}

@@ -129,7 +129,7 @@ func (m rootModel) View() string {
 			const maxLines, maxRunes = 32, 5120
 			for s := range sliced {
 				if i >= maxLines || runeCount >= maxRunes {
-					str.WriteString(gray.Render("... output-ը տեսողականորեն կրճատվել է, բայց ամբողջական տարբերակը պահվել Է"))
+					str.WriteString(gray.Render("... output-ը տեսողականորեն կրճատվել է, բայց ամբողջական տարբերակը պահվել է"))
 					str.WriteByte('\n')
 					break
 				}
