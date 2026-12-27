@@ -49,7 +49,7 @@ var loginCmd = &cobra.Command{
 
 		loginURL := api.FrontendBaseURL() + "/cli/login"
 
-		fmt.Println("Անցիր էս հղումով.\n" + loginURL)
+		fmt.Println("Անցիր այս հղումով.\n" + loginURL)
 
 		inputChan := make(chan string)
 

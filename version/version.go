@@ -47,8 +47,8 @@ func FetchUpdateInfo(currentVersion string) VersionInfo {
 
 func (v *VersionInfo) PromptUpdateIfAvailable() {
 	if v.IsOutdated {
-		fmt.Fprintln(os.Stderr, "Հասանելի Է sovorem CLI-ի նոր version!")
-		fmt.Fprintln(os.Stderr, "CLI-ը update անելու համար run արա էս command-ը.")
+		fmt.Fprintln(os.Stderr, "Հասանելի է sovorem CLI-ի նոր version!")
+		fmt.Fprintln(os.Stderr, "CLI-ը update անելու համար run արա այս command-ը.")
 		fmt.Fprintln(os.Stderr, "  sovorem upgrade")
 		fmt.Fprintln(os.Stderr, "կամ")
 		fmt.Fprintf(os.Stderr, "  go install github.com/Sovorem/sovorem@%s\n\n", v.LatestVersion)
