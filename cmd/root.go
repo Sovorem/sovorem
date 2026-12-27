@@ -23,7 +23,7 @@ var (
 var rootCmd = &cobra.Command{
 	Use:   "sovorem",
 	Short: "Sovorem.am-ի պաշտոնական CLI",
-	Long: `Sovorem.am-ի պաշտոնական CLI-ը։ Էս ծրագիրը նախատեսված Է
+	Long: `Sovorem.am-ի պաշտոնական CLI-ը։ Այս ծրագիրը նախատեսված Է
 որպես կայքի օգնական app (ոչ թե փոխարինող)։`,
 }
 
@@ -181,7 +181,7 @@ func promptToContinue(title string, message string, prompt string) bool {
 func requireAuth(cmd *cobra.Command, args []string) {
 	promptLoginAndExitIf := func(condition bool) {
 		if condition {
-			fmt.Fprintln(os.Stderr, "Էս command-ը run անելու համար պետք Է login եղած լինես։")
+			fmt.Fprintln(os.Stderr, "Այս command-ը run անելու համար պետք Է login եղած լինես։")
 			fmt.Fprintln(os.Stderr, "Արի սկզբից 'sovorem login' run անենք։")
 			os.Exit(1)
 		}

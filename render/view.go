@@ -209,7 +209,7 @@ func (m rootModel) View() string {
 		str.WriteByte('\n')
 		currentDate := time.Now().Format("2006-01-02")
 		if strings.HasSuffix(currentDate, "04-01") {
-			str.WriteString(magenta.Render(fmt.Sprintf("Էս դեպքի մասին զեկուցվել Է քո համակարգային ադմինիստրատորին։ [%s]\n", currentDate)))
+			str.WriteString(magenta.Render(fmt.Sprintf("Այս դեպքի մասին զեկուցվել Է քո համակարգային ադմինիստրատորին։ [%s]\n", currentDate)))
 		}
 	}
 
